@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TTS Reader</title>
+<style>
+  body {
+    width: 260px;
+    margin: 0;
+    padding: 12px;
+    background: #0d1117;
+    color: #c9d1d9;
+    font-family: ui-sans-serif, system-ui, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 13px;
+  }
+  h1 {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #f0f6fc;
+  }
+  label {
+    display: block;
+    margin: 8px 0 4px;
+    font-size: 11px;
+    color: #8b949e;
+  }
+  select {
+    width: 100%;
+    background: #161b22;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 6px 8px;
+    font-family: inherit;
+    font-size: 12px;
+  }
+  .row { display: flex; gap: 8px; margin-top: 12px; }
+  button {
+    flex: 1 1 auto;
+    background: #21262d;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  button:hover { background: #30363d; border-color: #8b949e; }
+  button.primary { background: #238636; border-color: #2ea043; color: #fff; }
+  button.primary:hover { background: #2ea043; }
+  .hint {
+    margin-top: 10px;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #484f58;
+  }
+</style>
+</head>
+<body>
+  <h1>TTS Reader</h1>
+
+  <label for="voice">Voice</label>
+  <select id="voice"></select>
+
+  <label for="rate">Speed</label>
+  <select id="rate">
+    <option value="0.5">0.5x (slow)</option>
+    <option value="0.75">0.75x</option>
+    <option value="1" selected>1x (normal)</option>
+    <option value="1.25">1.25x</option>
+    <option value="1.5">1.5x (fast)</option>
+    <option value="2">2x (very fast)</option>
+  </select>
+
+  <div class="row">
+    <button id="stop" type="button">Stop</button>
+    <button id="apply" class="primary" type="button">Save</button>
+  </div>
+
+  <div class="hint">
+    Select text on a page, right-click and pick "Read selection aloud".
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

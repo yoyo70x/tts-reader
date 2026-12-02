@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TTS Reader</title>
+<style>
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: #0d1117;
+    color: #c9d1d9;
+    font-family: ui-sans-serif, system-ui, "Segoe UI", Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+  }
+  /* The shared panel fills this window instead of floating over a page. */
+  #tts-reader-panel {
+    position: static !important;
+    left: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-height: none !important;
+    height: 100vh;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+  #tts-reader-panel .tr-hint { display: none; }
+  #tts-reader-panel .tr-text { font-size: 18px; }
+</style>
+</head>
+<body>
+<script src="tts-core.js"></script>
+<script src="tts-ui.js"></script>
+<script src="reader.js"></script>
+</body>
+</html>
